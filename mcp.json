@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "gust-context-workspace": {
+      "url": "https://workspace.gustai.app/api/mcp"
+    }
+  }
+}
