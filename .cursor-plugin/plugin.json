@@ -1,0 +1,15 @@
+{
+  "name": "gust-context-workspace",
+  "displayName": "Gust Context Workspace",
+  "version": "1.0.0",
+  "description": "Connect Cursor to Gust Context Workspace scopes, versioned artifacts, concepts, and read-only scope graph queries over keyless OAuth.",
+  "author": {
+    "name": "SlimCloud",
+    "email": "support@gustai.app"
+  },
+  "homepage": "https://workspace.gustai.app",
+  "license": "MIT",
+  "keywords": ["cursor", "plugin", "mcp", "context", "scopes", "artifacts", "knowledge-graph", "gust"],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
